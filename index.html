@@ -308,10 +308,26 @@ const M=[
 ['perfil','Perfil','O perfil do Instagram sai do celular e vira letra em volume.','Cafeteria, loja, profissional, divulgação de perfil.',16],
 ['lugar','Presença Lugar','Palavra acesa atrás da pessoa e o espaço contado em volta dela.','Espaço de eventos, imóvel, hotel, restaurante.',10],
 ['palco','Presença Palco','Faixa de texto contorna quem fala e os tópicos surgem na mão.','Curso, palestra, mentoria, aula aberta.',10],
-['vitrine','Vitrine','O bruto vira filme na sua frente, com cartões passando em 3D.','Portfólio, editor, agência, antes e depois.',10]
+['vitrine','Vitrine','O bruto vira filme na sua frente, com cartões passando em 3D.','Portfólio, editor, agência, antes e depois.',10],
+['popup','Livro Pop-up','O livro abre e a cena se levanta em papel, com a frase na dobra.','Pousada, imóvel, escola, evento.',6],
+['explodida','Vista Explodida','O produto se abre em camadas, com etiquetas, e se fecha de novo.','Aparelho, comida, cosmético, aplicativo.',7],
+['blocos','Blocos','Milhares de cubos caem e constroem o objeto.','Rádio, jogo, escola, lançamento.',6],
+['mapa','Mapa','A rota acesa corre pela cidade e o pino cai no destino.','Entrega, loja nova, evento, imóvel.',6],
+['diorama','Papel e Luz','A câmera atravessa camadas de papel até o sol.','Fim de ano, fé, homenagem, turismo.',6],
+['inflado','Balão','Letras metalizadas enchem como balão, com confete.','Aniversário, promoção, ano novo.',5],
+['ps1','Game Anos 90','Corrida noturna de videogame antigo, com a marca na chegada.','Auto center, evento, loja geek.',9],
+['quadrinho','Quadrinho','Página de gibi viva, com falas que saltam.','Promoção, delivery, humor.',8],
+['riso','Risografia','Cartaz impresso em que as tintas entram uma por vez.','Café, feira, show, livraria.',7],
+['aquarela','Aquarela','Começa no lápis e a cor se espalha pelo papel.','Casamento, bebê, viagem, convite.',6],
+['jornal','Jornal','O jornal cai na mesa e a câmera entra na foto da capa.','Notícia, inauguração, rádio.',8],
+['virada','Virada','O problema vira solução sem nenhum corte.','Sistema, clínica, serviço, agenda.',31],
+['nimbo','Mascote 3D','Um personagem brilhante muda de forma a cada ideia.','Mascote, aplicativo, lançamento.',29],
+['app','App','A tela do aplicativo ganha vida em peças soltas.','Aplicativo, plataforma, delivery.',27],
+['comercial','Comercial','Do produto em 3D até a chamada final.','Produto, oferta, campanha.',24],
+['estudio','Estúdio','Texto com peso, ritmo e palavra que vira 3D.','Reels, anúncio, frase, roteiro.',20]
 ].map(([id,nome,d,u,s,h])=>({id,nome,d,u,s,h}));
 const by=Object.fromEntries(M.map(m=>[m.id,m]));
-const R=[['Para vender sem parecer anúncio',['giro','montagem','cenario','renova','painel','perfil','guia']],['Animação desenhada',['massinha','anime','lapis','pixel','papel','nanquim','anos30','tracos'],1],['Para contar história e prender',['dark','mundos','misterio','colagem','cinema']],['Para ninguém passar reto',['travessia','lugar','estilos','editorial','encadeado','palco','vitrine'],1]];
+const R=[['Para vender sem parecer anúncio',['giro','montagem','cenario','virada','comercial','explodida','app','mapa','renova','painel','perfil','guia']],['Animação desenhada',['massinha','anime','lapis','aquarela','pixel','papel','nanquim','anos30','tracos'],1],['Papel, tinta e nostalgia',['quadrinho','popup','ps1','diorama','jornal','riso']],['Para contar história e prender',['dark','mundos','misterio','colagem','cinema']],['Para ninguém passar reto',['inflado','travessia','blocos','nimbo','lugar','estilos','estudio','editorial','encadeado','palco','vitrine'],1]];
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)'),touch=matchMedia('(hover:none)');
 const play=v=>{const p=v.play();p&&p.catch(()=>{})};
 
